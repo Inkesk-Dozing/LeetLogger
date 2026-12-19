@@ -129,3 +129,7 @@ LeetLogger/
 ## 📄 License
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
+
+---
+
+<sub>Built by <a href="https://github.com/Inkesk-Dozing">@Inkesk-Dozing</a>. Also check out <a href="https://github.com/Inkesk-Dozing/entab-D">entab-D</a> (browser tab organizer) and <a href="https://github.com/Inkesk-Dozing/Resume-and-Thread">Resume &amp; Thread</a>.</sub>
